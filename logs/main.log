@@ -1,0 +1,28 @@
+2025-10-23 21:04:12 [info] Starting app {
+  appVersion: '0.14.4',
+  isPackaged: true,
+  platform: 'win32',
+  arch: 'x64',
+  nodeVersion: '22.19.0'
+}
+2025-10-23 21:04:12 [info] Starting app {
+  appVersion: '0.14.4',
+  isPackaged: true,
+  platform: 'win32',
+  arch: 'x64',
+  nodeVersion: '22.19.0'
+}
+2025-10-23 21:04:12 [info] App is installed, enabling initial check and auto-updates
+2025-10-23 21:04:12 [info] Checking for updates
+2025-10-23 21:04:14 [info] Starting periodic extension update checks (interval: 21600000ms)
+2025-10-23 21:04:14 [info] Checking 0 extensions via can_install API using stored metadata
+2025-10-23 21:04:14 [info] can_install check completed: 0 extensions checked: [ [length]: 0 ]
+2025-10-23 21:04:14 [info] Successfully fetched blocklist from https://claude.ai/api/organizations/6be1737d-8760-49ad-8bd5-79102e43eaf6/dxt/blocklist with 0 entries
+2025-10-23 21:04:14 [info] Saved 1 blocklists with 0 entries
+2025-10-23 21:04:14 [info] Successfully updated blocklist
+2025-10-23 21:04:14 [info] Organization allowlist enabled: false
+2025-10-23 21:04:14 [info] Updated allowlist enabled state: false
+2025-10-23 21:04:17 [info] MCP Server connection requested for: CCH Axcess
+2025-10-23 21:04:17 [info] Launching MCP Server: CCH Axcess
+2025-10-23 21:04:17 [info] Checking if UtilityProcess should be used for extension CCH Axcess
+2025-10-23 21:04:17 [warn] UtilityProcess Check: Extension CCH Axcess not found in installed extensions
